@@ -6,7 +6,7 @@
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1a6b,100:1f5fff&height=220&section=header&text=Sonu%20Sharma&fontSize=70&fontColor=ffffff&animation=fadeIn" width="100%"/>
-<h1 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="50" alt="👋"/>&nbsp; Hey I'm Sonu Sharma &nbsp;✨</h1>
+<h1 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="30" alt="👋"/>&nbsp; Hey I'm Sonu Sharma &nbsp;✨</h1>
 
 <h3 align="center">💻 Aspiring Full Stack Developer | C++ & DSA Enthusiast</h3>
 ### 💻 Aspiring Full Stack Developer | C++ & DSA Enthusiast
