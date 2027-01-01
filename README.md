@@ -45,7 +45,7 @@
 - 🧠 Solving coding challenges on **LeetCode**
 - 🛠️ Interested in building useful and practical projects
 - 🎯 Working toward becoming a **Full Stack Developer**
-- 📁 Explore my repositories: GitHub Projects
+- 📁 - 📁 Explore my repositories: [GitHub Projects](https://github.com/ietsonusharma109?tab=repositories)
 - 📫 Contact me: **sonuksharma6203@gmail.com**
 ---
 
