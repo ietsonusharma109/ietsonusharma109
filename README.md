@@ -1,6 +1,6 @@
 
 <!-- ======================================================= -->
-<!--                HEY I,M SONU SHARMA                  -->
+<!--                 HEY I,M SONU SHARMA                  -->
 <!-- =============================================== | PROFILE                   -->
 <!-- ======================================================= -->
 
@@ -12,16 +12,15 @@
 </p><p align="center">
   
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1a6b,100:1f5fff&height=220&section=header&text=Sonu%20Sharma&fontSize=70&fontColor=ffffff&animation=fadeIn" width="100%"/>
-<h1 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="30"alt="👋"/>&nbsp;𝐇𝐄𝐘! 𝐈'𝐌 𝐒𝐎𝐍𝐔 𝐒𝐇𝐀𝐑𝐌𝐀&nbsp;✨</h1>
+<h1 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="30"alt="👋"/>&nbsp;𝐇𝐄𝐘! 𝐈'𝐌 𝐒𝐎𝐍𝐔 𝐒𝐇𝐀𝐑𝐌𝐀&nbsp;👑</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Aspiring+Full+Stack+Developer+%7C+C%2B%2B+%26+DSA+Enthusiast" alt="💻Aspiring Full Stack Developer | C++ & DSA Enthusiast" />
-</p>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=FFD700&center=true&vCenter=true&width=600&lines=Code.+Learn.+Build.+Repeat.+%F0%9F%9A%80" alt="Code. Learn. Build. Repeat." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Aspiring+Full+Stack+Developer+%7C+C%2B%2B+%26+DSA+Enthusiast" alt="Aspiring Full Stack Developer | C++ & DSA Enthusiast" />
 </p>
 
-Building my coding skills one problem and one project at a time.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=80&text=%E2%9C%A8%20Code.%20Learn.%20Build.%20Repeat.%20%E2%9C%A8&fontSize=34&fontColor=FFF200&stroke=FF6A00&strokeWidth=1&animation=blinking" alt="Code. Learn. Build. Repeat." />
+</p>
 
 <a href="https://github.com/ietsonusharma109">
   <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
