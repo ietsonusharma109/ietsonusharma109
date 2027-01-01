@@ -12,7 +12,7 @@
 </p><p align="center">
   
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1a6b,100:1f5fff&height=220&section=header&text=Sonu%20Sharma&fontSize=70&fontColor=ffffff&animation=fadeIn" width="100%"/>
-<h1 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="30"alt="👋"/>&nbsp;Hey I'm Sonu Sharma&nbsp;✨</h1>
+<h1 align="center"><img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="30"alt="👋"/>&nbsp;𝐇𝐄𝐘! 𝐈'𝐌 𝐒𝐎𝐍𝐔 𝐒𝐇𝐀𝐑𝐌𝐀&nbsp;✨</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Aspiring+Full+Stack+Developer+%7C+C%2B%2B+%26+DSA+Enthusiast" alt="💻Aspiring Full Stack Developer | C++ & DSA Enthusiast" />
