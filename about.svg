@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="160" font-family="Segoe UI, Arial, sans-serif" font-size="16">
+  <text x="10" y="22" fill="#32CD32">• 🌱 Currently learning <tspan font-weight="bold">HTML and Web Development</tspan></text>
+  <text x="10" y="53" fill="#FF8C00">• 💡 Practicing <tspan font-weight="bold">Data Structures and Algorithms using C++</tspan></text>
+  <text x="10" y="84" fill="#C77DFF">• 🧠 Solving coding challenges on <tspan font-weight="bold">LeetCode</tspan></text>
+  <text x="10" y="115" fill="#00BFFF">• 🛠️ Interested in building useful and practical projects</text>
+  <text x="10" y="146" fill="#FF6347">• 🎯 Working toward becoming a <tspan font-weight="bold">Full Stack Developer</tspan></text>
+</svg>
