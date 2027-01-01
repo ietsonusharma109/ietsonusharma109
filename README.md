@@ -47,7 +47,6 @@
 - 🎯 Working toward becoming a **Full Stack Developer**
 - 📂 Explore my repositories: [GitHub Projects](https://github.com/ietsonusharma109?tab=repositories)
 - 📫 Contact me: **sonuksharma6203@gmail.com**
-
 ---
 
 ## 🧰 Languages & Tools
