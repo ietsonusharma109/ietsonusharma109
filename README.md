@@ -85,10 +85,9 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ietsonusharma109&show_icons=true&rank_icon=github&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=ietsonusharma109&show_icons=true&rank_icon=github&include_all_commits=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ietsonusharma109&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
-
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ietsonusharma109&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
 </div>
 
 <div align="center">
@@ -160,7 +159,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=ietsonusharma109&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies" />
+<img src="https://trophy.ryglcloud.net/?username=ietsonusharma109&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies" />
 
 </div>
 
